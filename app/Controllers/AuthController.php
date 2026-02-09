@@ -5,7 +5,7 @@ namespace App\Controllers;
 use App\Models\UserModel;
 use CodeIgniter\Controller;
 
-class authController extends Controller{
+class AuthController extends Controller{
 	protected $userModel;
 
 	public function __construct(){

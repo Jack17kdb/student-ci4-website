@@ -66,7 +66,7 @@ class StudentController extends Controller{
 		if(!$this->studentModel->save($data)){
 			return redirect()
 				->back()
-				->withInputs()
+				->withInput()
 				->with('errors', $this-studentModel->errors());
 		}
 
